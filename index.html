@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Stackly IT Solutions</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+
+        <a href="index.html">
+
+            <img src="./Assest/stacklylogo (1).webp"
+                 alt="Stackly Logo">
+
+        </a>
+
+    </div>
+
+    <nav id="mobileMenu">
+
+    <a href="#home" onclick="toggleMenu()">Home</a>
+    <a href="#about" onclick="go404()">About</a>
+    <a href="#services" onclick="go404()">Services</a>
+    <a href="#projects" onclick="go404()">Projects</a>
+    <a href="#contact" onclick="go404()">Contact</a>
+
+    <button class="mobile-login"
+            onclick="go404()">
+        Login
+    </button>
+
+</nav>
+
+    
+<div class="menu-toggle" onclick="toggleMenu()">
+    <i id="menuIcon" class="fas fa-bars"></i>
+</div>
+    <button onclick="go404()">
+
+        Login
+
+    </button>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero"
+         id="home">
+
+    <div class="hero-content">
+
+        <span>
+
+            STACKLY IT SOLUTIONS
+
+        </span>
+
+        <h1>
+
+            Accelerating Digital
+            Transformation Through
+            Technology
+
+        </h1>
+
+        <p>
+
+            We provide software development,
+            cloud solutions, cybersecurity,
+            AI automation and enterprise
+            digital solutions.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <button onclick="go404()">
+
+                Get Started
+
+            </button>
+
+            <button class="secondary-btn"
+                    onclick="go404()">
+
+                Explore Services
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="./Assest/k4oGf9vqPa4ShXid5105mt2EoDoWIchCH4odT1pJGodHDbSMtmkacwExkEC-oj31oO24dm1o6f3dd0Skd5A-wpXX19dNY5W8KhiAvoHIOic3OenDa-SmfHGVvF6_an7Iunf2f6C1BG7pXTeQ_I2w59YmOZGsDj4CP74fM7Dmx08QGggJlN-M2WQ7kAVcL3vz.webp"
+             alt="Hero Image">
+
+    </div>
+
+</section>
+
+<!-- TRUSTED CLIENTS -->
+
+<section class="clients">
+
+    <div class="section-title">
+
+        <span>
+
+            TRUSTED CLIENTS
+
+        </span>
+
+        <h2>
+
+            Trusted By Leading Companies
+
+        </h2>
+
+    </div>
+
+    <div class="client-logos">
+
+        <img src="./Assest/BHUrcLXepv5MfTZzI3nQs0Rm3Wi43_N6zdfxF0Ms62eRROIPiUnmJya-3VVbpAIaigxOFp_lAnvlHh03x6OTp7Xo6bcHSdiJemJLa_uigm3PCLQVWs69J9fYhnAc4zKdUH3WCrfjoHDsOtpOJyfr7xR-pJZguJuAXd8oYaqhHM5pEU7Gj2U1Uo76-IHKlq0s.webp">
+
+        <img src="./Assest/Kpnsph5vUsl-Zyyl5h3bFKmEyQNmxaeVqe_zacutKAcZp9b7JMkyn5czxCpvjgmh5STZAhPmEsMaBx8Hfz7UxeuWFDO2tl7OBI7Z4HxRLQmNyHAnMfcFuVoR1OqkjlGgJ9335uM6KCK0jPArORe9AHGo1XK1AlIsywBXE3aDVo7r1zIz2AEflIzQgl8Qi0_0.webp">
+
+        <img src="./Assest/PElTOkW1cUsYU_oxO60kEbe43B-TZmkFDhwqMZEDTLLDJdcMvsybpFNvikVxbHv8zHVS9PMJPF-gpGG_hoIvN1_MNWMASbH9rzZjTw1zNkINCBkoL1gq2YiDpTCSRPSDh_m9OYvW80OTjCSupweC9WwTDX4ufRFtkBBx_B2LLn-7ek6js3NsPzi_wMTcTwUF.webp">
+
+        <img src="./Assest/DtcOKgw1Vf9LCiQsFPKUXYhoRI2uQTpJ46kLL9HjKXryZngrZAxn4dLTwBxHsD_86ksasS_OvqtayCMM_jTv1PP5pR9yyKWBYbNJffieDEA3TWStyUkH4FRoxJ0suTRKPFXBt9s6mS4g3VrqYZevLm7VaoSRn1LZfaFVoZh1w5k5LlEUSJxFQi6mLN6guppV.webp">
+
+        <img src="./Assest/18.webp">
+
+        <img src="./Assest/19.webp">
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about"
+         id="about">
+
+    <div class="about-image">
+
+        <img src="./Assest/NC8FGbsGIR7beT-1sRcQbod8f23n_FKdDAmpd6r2hZv6oHEK4ezQuc6pxA3MrgbzbJZON4rWy1Ho0Q_OH4Vh5gXjBGYCb8wkiqZV7APYw1jRxSacCTqNGytyWCy6VuohZOUp7ce8pZTHlbpKY0LxeuWWyeEsWGgBiK6_1id1AC0IP32kPMPI3qJD4lgO2uSe.webp"
+             alt="About">
+
+    </div>
+
+    <div class="about-content">
+
+        <span>
+
+            ABOUT US
+
+        </span>
+
+        <h2>
+
+            Driving Digital Innovation
+
+        </h2>
+
+        <p>
+
+            Stackly IT Solutions helps
+            businesses modernize operations
+            through software development,
+            cloud services and AI-powered
+            applications.
+
+        </p>
+
+        <div class="about-points">
+
+            <div>✔ Agile Development</div>
+
+            <div>✔ Cloud Ready Solutions</div>
+
+            <div>✔ Secure Applications</div>
+
+            <div>✔ 24/7 Support</div>
+
+        </div>
+
+    </div>
+    </section>
+<!-- ========================= -->
+
+<!-- SERVICES -->
+
+<!-- ========================= -->
+
+<section class="services"
+         id="services">
+
+<div class="section-title">
+
+    <span>
+        OUR SERVICES
+    </span>
+
+    <h2>
+        Smart IT Solutions
+    </h2>
+
+    <p>
+        Technology services that help
+        businesses grow digitally.
+    </p>
+
+</div>
+
+<div class="service-grid">
+
+    <div class="service-card">
+
+        <img src="./Assest/11.webp"
+             alt="Web Development">
+
+        <h3>
+            Web Development
+        </h3>
+
+        <p>
+            Modern websites and enterprise
+applications for businesses.
+        </p>
+
+        <button onclick="go404()">
+            Explore Service
+        </button>
+
+    </div>
+
+    <div class="service-card">
+
+        <img src="./Assest/12.webp"
+             alt="Mobile Apps">
+
+        <h3>
+            Mobile App Development
+        </h3>
+
+        <p>
+            Android and iOS applications
+for modern businesses.
+        </p>
+
+        <button onclick="go404()">
+            Explore Service
+        </button>
+
+    </div>
+
+    <div class="service-card">
+
+        <img src="./Assest/13.webp"
+             alt="Cloud Solutions">
+
+        <h3>
+            Cloud Solutions
+        </h3>
+
+        <p>
+            Secure cloud infrastructure
+and migration services.
+        </p>
+
+        <button onclick="go404()">
+            Explore Service
+        </button>
+
+    </div>
+
+    <div class="service-card">
+
+        <img src="./Assest/14.webp"
+             alt="Cyber Security">
+
+        <h3>
+            Cyber Security
+        </h3>
+
+        <p>
+            Protect systems, networks
+and business data.
+        </p>
+
+        <button onclick="go404()">
+            Explore Service
+        </button>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- ========================= -->
+
+<!-- DEVELOPMENT PROCESS -->
+
+<!-- ========================= -->
+
+<section class="process">
+
+    <div class="section-title">
+
+        <span>OUR PROCESS</span>
+
+        <h2>How We Build Digital Solutions</h2>
+
+        <p>
+            A streamlined process that ensures quality,
+            speed and customer satisfaction.
+        </p>
+
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="circle">🔍</div>
+            <h3>Discovery</h3>
+            <p>Understanding business requirements and goals.</p>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle">📋</div>
+            <h3>Planning</h3>
+            <p>Creating strategy, architecture and roadmap.</p>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle">💻</div>
+            <h3>Development</h3>
+            <p>Building scalable and secure applications.</p>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle">🧪</div>
+            <h3>Testing</h3>
+            <p>Quality assurance and performance testing.</p>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle">🚀</div>
+            <h3>Deployment</h3>
+            <p>Launching applications to production.</p>
+        </div>
+
+        <div class="timeline-item">
+            <div class="circle">🎧</div>
+            <h3>Support</h3>
+            <p>Continuous maintenance and improvements.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+
+<!-- TECHNOLOGIES -->
+
+<!-- ========================= -->
+
+<section class="technologies"
+         id="technologies">
+
+
+<div class="section-title">
+
+    <span>
+        TECHNOLOGIES
+    </span>
+
+    <h2>
+        Technology Stack
+    </h2>
+
+    <p>
+        Modern technologies used
+        by our expert team.
+    </p>
+
+</div>
+
+<div class="tech-grid">
+
+    <div><i class="fab fa-java"></i> Java</div>
+
+    <div><i class="fas fa-leaf"></i> Spring Boot</div>
+
+    <div><i class="fab fa-react"></i> React</div>
+
+    <div><i class="fab fa-node-js"></i> Node.js</div>
+
+    <div><i class="fab fa-python"></i> Python</div>
+
+    <div><i class="fas fa-mobile-alt"></i> Flutter</div>
+
+    <div><i class="fab fa-aws"></i> AWS</div>
+
+    <div><i class="fab fa-microsoft"></i> Azure</div>
+
+    <div><i class="fas fa-database"></i> MongoDB</div>
+
+    <div><i class="fas fa-server"></i> MySQL</div>
+
+</div>
+</section>
+
+<!-- ========================= -->
+
+<!-- PROJECTS -->
+
+<!-- ========================= -->
+
+<section class="projects"
+         id="projects">
+
+
+<div class="section-title">
+
+    <span>
+        FEATURED PROJECTS
+    </span>
+
+    <h2>
+        Success Stories
+    </h2>
+
+    <p>
+        Innovative solutions developed
+        for modern businesses.
+    </p>
+
+</div>
+
+<div class="project-grid">
+
+    <div class="project-card">
+
+        <img src="./Assest/15.webp"
+             alt="Project">
+
+        <h3>
+            HR Management System
+        </h3>
+
+        <p>
+            Employee management,
+            attendance and payroll.
+        </p>
+
+        <button onclick="go404()">
+
+            View Project
+
+        </button>
+
+    </div>
+
+    <div class="project-card">
+
+        <img src="./Assest/16.webp"
+             alt="Project">
+
+        <h3>
+            Hospital Management
+        </h3>
+
+        <p>
+            Healthcare platform for
+            hospitals and clinics.
+        </p>
+
+        <button onclick="go404()">
+
+            View Project
+
+        </button>
+
+    </div>
+
+    <div class="project-card">
+
+        <img src="./Assest/17.webp"
+             alt="Project">
+
+        <h3>
+            AI Chatbot Solution
+        </h3>
+
+        <p>
+            AI-powered customer
+            support automation.
+        </p>
+
+        <button onclick="go404()">
+
+            View Project
+
+        </button>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- ========================= -->
+
+<!-- STATISTICS -->
+
+<!-- ========================= -->
+
+<section class="stats">
+
+
+<div class="stat-box">
+
+    <h2>500+</h2>
+
+    <p>
+        Projects Delivered
+    </p>
+
+</div>
+
+<div class="stat-box">
+
+    <h2>200+</h2>
+
+    <p>
+        Happy Clients
+    </p>
+
+</div>
+
+<div class="stat-box">
+
+    <h2>50+</h2>
+
+    <p>
+        IT Experts
+    </p>
+
+</div>
+
+<div class="stat-box">
+
+    <h2>15+</h2>
+
+    <p>
+        Countries Served
+    </p>
+
+</div>
+
+
+</section>
+
+<!-- ========================= -->
+
+<!-- TESTIMONIALS -->
+
+<!-- ========================= -->
+
+<section class="testimonials">
+
+    <div class="section-title">
+
+        <span>TESTIMONIALS</span>
+
+        <h2>What Our Clients Say</h2>
+
+        <p>
+            Trusted by businesses worldwide.
+        </p>
+
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+
+            <i class="fas fa-quote-left"></i>
+
+            <p>
+                Stackly delivered our ERP solution
+                ahead of schedule with excellent quality.
+            </p>
+
+            <h4>Business Director</h4>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <i class="fas fa-quote-left"></i>
+
+            <p>
+                Professional team with outstanding
+                technical support and communication.
+            </p>
+
+            <h4>Startup Founder</h4>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <i class="fas fa-quote-left"></i>
+
+            <p>
+                Their cloud migration service was
+                smooth, secure and efficient.
+            </p>
+
+            <h4>Operations Manager</h4>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+
+<!-- FAQ -->
+
+<!-- ========================= -->
+
+<section class="faq">
+
+
+<div class="section-title">
+
+    <span>
+        FAQ
+    </span>
+
+    <h2>
+        Frequently Asked Questions
+    </h2>
+
+</div>
+
+<div class="faq-container">
+
+    <div class="faq-item">
+
+        <h3>
+            What technologies do you use?
+        </h3>
+
+        <p>
+            We use Java, Spring Boot,
+            React, Node.js, AWS,
+            Azure and modern frameworks.
+        </p>
+
+    </div>
+
+    <div class="faq-item">
+
+        <h3>
+            Do you provide support?
+        </h3>
+
+        <p>
+            Yes, we provide technical
+            support and maintenance
+            after deployment.
+        </p>
+
+    </div>
+
+    <div class="faq-item">
+
+        <h3>
+            Can you build custom software?
+        </h3>
+
+        <p>
+            Yes, we specialize in
+            custom software solutions
+            for businesses.
+        </p>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- ========================= -->
+
+<!-- CONTACT -->
+
+<!-- ========================= -->
+
+<section class="contact"
+         id="contact">
+
+
+<div class="section-title">
+
+    <span>
+        CONTACT US
+    </span>
+
+    <h2>
+        Let's Build Something Amazing
+    </h2>
+
+</div>
+
+<div class="contact-wrapper">
+
+    <div class="contact-info">
+
+        <h3>
+            Contact Information
+        </h3>
+
+        <p>
+            support@stackly.com
+        </p>
+
+        <p>
+            +91 1111122222
+        </p>
+
+        <p>
+            Chennai, Tamil Nadu
+        </p>
+
+    </div>
+    <form id="contactForm">
+
+    <input type="text"
+           id="name"
+           placeholder="Your Name"
+           required>
+
+    <input type="email"
+           id="email"
+           placeholder="Your Email"
+           required>
+
+    <textarea id="message"
+              placeholder="Your Message"
+              required></textarea>
+
+    <button type="submit">
+        Send Message
+    </button>
+
+</form>
+
+</div>
+
+
+</section>
+
+<!-- ========================= -->
+
+<!-- FOOTER -->
+
+<!-- ========================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+    <a href="#home">
+        <img src="./Assest/stacklylogo (1).webp"
+             class="footer-logo"
+             alt="Stackly Logo">
+    </a>
+
+    <p>
+        Stackly IT Solutions provides
+        innovative software development,
+        cloud services and digital
+        transformation solutions.
+    </p>
+
+</div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+
+            <a href="#about" onclick="go404()">About</a>
+
+            <a href="#services" onclick="go404()">Services</a>
+
+            <a href="#projects" onclick="go404()">Projects</a>
+
+            <a href="#contact" onclick="go404()">Contact</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Services</h3>
+
+            <a href="#" onclick="go404()">Web Development</a>
+
+            <a href="#" onclick="go404()">Mobile Apps</a>
+
+            <a href="#" onclick="go404()">Cloud Solutions</a>
+
+            <a href="#" onclick="go404()">Cyber Security</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <div class="footer-box">
+    <p>
+        <i class="fas fa-envelope"></i>
+        support@stackly.com
+    </p>
+
+    <p>
+        <i class="fas fa-phone"></i>
+        +91 1111122222
+    </p>
+
+    <p>
+        <i class="fas fa-location-dot"></i>
+        Chennai, Tamil Nadu
+    </p>
+
+</div>
+
+            <div class="social-icons">
+
+    <i class="fab fa-linkedin" onclick="go404()"> </i>
+
+    <i class="fab fa-github" onclick="go404()"></i>
+
+    <i class="fab fa-instagram" onclick="go404()"></i>
+
+    <i class="fab fa-facebook" onclick="go404()"></i>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Stackly IT Solutions.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+<!-- JAVASCRIPT -->
+
+<script>
+
+function go404(){
+
+    window.location.href =
+    "404.html";
+
+}
+
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    let name =
+    document.getElementById("name").value.trim();
+
+    let email =
+    document.getElementById("email").value.trim();
+
+    let message =
+    document.getElementById("message").value.trim();
+
+    if(name && email && message){
+
+        this.reset();
+
+        window.location.href =
+        "index.html#home";
+
+    }
+
+});
+function toggleMenu() {
+    const menu = document.getElementById("mobileMenu");
+    const icon = document.getElementById("menuIcon");
+
+    menu.classList.toggle("active");
+
+    if(menu.classList.contains("active")) {
+        icon.classList.remove("fa-bars");
+        icon.classList.add("fa-times");
+    } else {
+        icon.classList.remove("fa-times");
+        icon.classList.add("fa-bars");
+    }
+}
+</script>
+
+</body>
+
+</html>
